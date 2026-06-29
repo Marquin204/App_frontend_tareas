@@ -1,7 +1,7 @@
 const { createApp, ref, onMounted, computed } = Vue;
 
 //const API_URL = 'http://localhost:3000/tareas';
-const API_URL = 'https://mi-api-tareas.onrender.com/tareas';
+const API_URL = 'https://mi-api-tareas-bqf3.onrender.com/tareas';  // Cambia esto a la URL de tu backend desplegado
 
 const app = createApp({
   setup() {
